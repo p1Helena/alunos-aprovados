@@ -1,0 +1,17 @@
+{
+  "name": "array_objetos",
+  "version": "1.0.0",
+  "description": "",
+  "main": "notas.js",
+  "scripts": {
+    "build": "babel src --watch -d dist"
+  },
+  "browserslist": "> 0.25%",
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "@babel/cli": "^8.1.7",
+    "@babel/core": "^8.1.7",
+    "@babel/preset-env": "^8.1.5"
+  }
+}
